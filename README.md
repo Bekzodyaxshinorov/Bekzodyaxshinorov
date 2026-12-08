@@ -37,7 +37,7 @@ I am a **Data & Business Analyst** based in Tashkent, specializing in **SQL, Pyt
 ### 🎓 Education & Languages
 
 - **Tashkent State University of Economics (TSUE)** — B.A. in Economics *(3rd Year)*
-- **Languages:** Uzbek (Native), English (Upper-Intermediate / C1), Russian (Intermediate / B1)
+- **Languages:** Uzbek (Native), English (Full professional proficiency), Russian (Limited professional proficiency)
 
 ---
 
